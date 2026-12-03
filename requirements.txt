@@ -1,0 +1,4 @@
+flask
+pymupf
+scikit-learn
+gunicorn
