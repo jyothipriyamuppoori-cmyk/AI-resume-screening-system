@@ -1,4 +1,4 @@
 flask
-pymupf
+PyMuPDF
 scikit-learn
 gunicorn
